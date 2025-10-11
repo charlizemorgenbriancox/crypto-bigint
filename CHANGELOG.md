@@ -669,3 +669,5 @@ NOTE: this release was yanked due to [#82].
 
 ## 0.1.0 (2021-05-30)
 - Initial release
+
+<!-- Auto-update: 2025-10-11T09:15:38.845313 -->
